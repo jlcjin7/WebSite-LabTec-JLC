@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacto con LabTec">
+    <title>Contacto - LabTec</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-laptop"></i>
+                <span>LabTec</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="equipamiento.html">Equipamiento</a></li>
+                    <li><a href="beneficios.html">Beneficios</a></li>
+                    <li><a href="reservar.html">Reservar</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" style="padding: 60px 0;">
+        <div class="container">
+            <div style="position: relative; z-index: 10;">
+                <h1>Contacto</h1>
+                <p>Ponte en contacto con nuestro equipo</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-2" style="gap: 50px;">
+                <!-- Formulario de Contacto -->
+                <div>
+                    <div class="section-title" style="text-align: left;">
+                        <h2>Envíanos un Mensaje</h2>
+                    </div>
+
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="nombre"><i class="fas fa-user"></i> Nombre Completo *</label>
+                            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email"><i class="fas fa-envelope"></i> Correo Electrónico *</label>
+                            <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefono"><i class="fas fa-phone"></i> Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="Tu número de teléfono">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="asunto"><i class="fas fa-tag"></i> Asunto *</label>
+                            <select id="asunto" name="asunto" required>
+                                <option value="">Selecciona un asunto</option>
+                                <option value="consulta">Consulta General</option>
+                                <option value="reserva">Problema con Reserva</option>
+                                <option value="info">Solicitar Información</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje"><i class="fas fa-comment"></i> Mensaje *</label>
+                            <textarea id="mensaje" name="mensaje" required placeholder="Tu mensaje..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Información de Contacto -->
+                <div>
+                    <div class="section-title" style="text-align: left;">
+                        <h2>Información de Contacto</h2>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <h4 style="color: var(--color-primary-dark); margin-bottom: 1rem;">
+                            <i class="fas fa-map-marker-alt" style="margin-right: 0.5rem;"></i> Ubicación
+                        </h4>
+                        <p>Calle Principal #456<br>La Paz, Bolivia</p>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <h4 style="color: var(--color-primary-dark); margin-bottom: 1rem;">
+                            <i class="fas fa-phone" style="margin-right: 0.5rem;"></i> Teléfono
+                        </h4>
+                        <p><a href="tel:+59121234567">+591 (2) 123-4567</a></p>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <h4 style="color: var(--color-primary-dark); margin-bottom: 1rem;">
+                            <i class="fas fa-envelope" style="margin-right: 0.5rem;"></i> Correo Electrónico
+                        </h4>
+                        <p><a href="mailto:info@labtec.edu.bo">info@labtec.edu.bo</a></p>
+                    </div>
+
+                    <div class="card">
+                        <h4 style="color: var(--color-primary-dark); margin-bottom: 1rem;">
+                            <i class="fas fa-clock" style="margin-right: 0.5rem;"></i> Horarios de Atención
+                        </h4>
+                        <p>
+                            <strong>Lunes a Viernes:</strong><br>
+                            08:00 AM - 06:00 PM<br><br>
+                            <strong>Sábado:</strong><br>
+                            09:00 AM - 01:00 PM<br><br>
+                            <strong>Domingo:</strong><br>
+                            Cerrado
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE REDES SOCIALES -->
+    <section class="section section-light">
+        <div class="container" style="text-align: center;">
+            <div class="section-title">
+                <h2>Síguenos en Redes Sociales</h2>
+                <p>Mantente actualizado con nuestras últimas noticias</p>
+            </div>
+
+            <div class="social-links" style="justify-content: center; gap: 2rem; margin-top: 2rem;">
+                <a href="#" style="width: 60px; height: 60px; font-size: 1.5rem;" title="Facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="#" style="width: 60px; height: 60px; font-size: 1.5rem;" title="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" style="width: 60px; height: 60px; font-size: 1.5rem;" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" style="width: 60px; height: 60px; font-size: 1.5rem;" title="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="#" style="width: 60px; height: 60px; font-size: 1.5rem;" title="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>LabTec</h4>
+                <p>Centro de formación en tecnología e informática.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Enlaces</h4>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p><strong>Teléfono:</strong><br>+591 (2) 123-4567</p>
+                <p><strong>Email:</strong><br><a href="mailto:info@labtec.edu.bo">info@labtec.edu.bo</a></p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacidad</a></li>
+                    <li><a href="#">Términos</a></li>
+                    <li><a href="#">Aviso Legal</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 LabTec. Todos los derechos reservados.</p>
+            <p style="font-size: 0.85rem; color: rgba(255,255,255,0.6); margin-top: 0.5rem;">
+                <i class="fas fa-info-circle"></i> Este es un sitio web de demostración.
+            </p>
+        </div>
+    </footer>
+
+    <!-- BANNER DE COOKIES -->
+    <div class="cookie-banner hidden" id="cookieBanner">
+        <p>Este sitio utiliza cookies para mejorar tu experiencia. <a href="#">Más información</a></p>
+        <button class="btn btn-primary" id="cookieAccept">Aceptar</button>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
